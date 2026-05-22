@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 32" fill="none" aria-hidden="true">
+  <!-- Q -->
+  <path
+    d="M14 8a10 10 0 1 1 0 16"
+    stroke="currentColor"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+  <line
+    x1="21"
+    y1="21"
+    x2="27"
+    y2="27"
+    stroke="currentColor"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+  <!-- R -->
+  <line
+    x1="36"
+    y1="8"
+    x2="36"
+    y2="27"
+    stroke="currentColor"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M36 8h11a9 9 0 0 1 0 11H36"
+    stroke="currentColor"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <line
+    x1="46"
+    y1="19"
+    x2="56"
+    y2="27"
+    stroke="currentColor"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+</svg>
